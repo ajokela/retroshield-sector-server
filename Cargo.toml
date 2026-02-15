@@ -1,0 +1,8 @@
+[package]
+name = "sector_server"
+version = "0.1.1"
+edition = "2021"
+description = "CP/M disk image server for RetroShield Z80 over WiFi"
+
+[dependencies]
+socket2 = "0.5"
